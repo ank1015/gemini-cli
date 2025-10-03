@@ -4,6 +4,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
+// Gemini Models
 export const DEFAULT_GEMINI_MODEL = 'gemini-2.5-pro';
 export const DEFAULT_GEMINI_FLASH_MODEL = 'gemini-2.5-flash';
 export const DEFAULT_GEMINI_FLASH_LITE_MODEL = 'gemini-2.5-flash-lite';
@@ -14,6 +15,20 @@ export const DEFAULT_GEMINI_EMBEDDING_MODEL = 'gemini-embedding-001';
 
 // Some thinking models do not default to dynamic thinking which is done by a value of -1
 export const DEFAULT_THINKING_MODE = -1;
+
+// OpenAI Models
+export const DEFAULT_OPENAI_MODEL = 'gpt-4o';
+export const OPENAI_GPT4_TURBO = 'gpt-4-turbo';
+export const OPENAI_GPT4 = 'gpt-4';
+export const OPENAI_GPT35_TURBO = 'gpt-3.5-turbo';
+export const OPENAI_GPT4O_MINI = 'gpt-4o-mini';
+
+// Anthropic Models
+export const DEFAULT_ANTHROPIC_MODEL = 'claude-3-5-sonnet-20241022';
+export const ANTHROPIC_CLAUDE_35_HAIKU = 'claude-3-5-haiku-20241022';
+export const ANTHROPIC_CLAUDE_3_OPUS = 'claude-3-opus-20240229';
+export const ANTHROPIC_CLAUDE_3_SONNET = 'claude-3-sonnet-20240229';
+export const ANTHROPIC_CLAUDE_3_HAIKU = 'claude-3-haiku-20240307';
 
 /**
  * Determines the effective model to use, applying fallback logic if necessary.
